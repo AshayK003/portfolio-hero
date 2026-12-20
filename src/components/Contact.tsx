@@ -23,7 +23,7 @@ export function Contact() {
           <div style={{ fontSize: 18, fontWeight: 600, letterSpacing: "-0.02em" }}>
             Find me <span style={{ color: "var(--color-crimson)" }}>online.</span>
           </div>
-          <p style={{ fontSize: 14, lineHeight: 1.6, color: "rgba(10,10,10,0.65)", marginTop: 8 }}>All my work is open-source and MIT-licensed. I&apos;m most active on GitHub and LinkedIn.</p>
+          <p style={{ fontSize: 14, lineHeight: 1.6, color: "var(--color-ink-muted)", marginTop: 8 }}>All my work is open-source (MIT or AGPL). I&apos;m most active on GitHub and LinkedIn.</p>
           <div style={{ display: "flex", flexDirection: "column", gap: 8, marginTop: 16 }}>
             {site.socials.map((s) => (
               <a key={s.label} href={s.url} target="_blank" rel="noopener noreferrer" className="contact-link">

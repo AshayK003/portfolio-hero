@@ -28,11 +28,11 @@ const geistMono = Geist_Mono({
 export const metadata: Metadata = {
   title: "Ashay Kushwaha — Systems Builder",
   description:
-    "I build systems that turn complexity into tools anyone can use. 18 open-source systems — risk models, causal engines, breach analytics — MIT-licensed, tested, deployed.",
+    "I build systems that turn complexity into tools anyone can use. 11 open-source systems — risk models, causal engines, breach analytics — tested and deployed.",
   openGraph: {
     title: "Ashay Kushwaha — Systems Builder",
     description:
-      "I build systems that turn complexity into tools anyone can use. 18 open-source systems — MIT-licensed, tested, deployed.",
+      "I build systems that turn complexity into tools anyone can use. 11 open-source systems — tested and deployed.",
     type: "website",
     locale: "en_US",
     siteName: "Ashay Kushwaha",

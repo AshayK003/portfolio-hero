@@ -31,7 +31,7 @@ export function Projects() {
         <div className="section-label">Selected Work</div>
         <h2 className="section-title">Shipped, tested, open-source.</h2>
         <p className="section-subtitle">
-          Open-source, MIT-licensed. Each project ships as a complete, production-ready tool — not a demo.
+          Open-source (MIT or AGPL). Each project ships as a complete, production-ready tool — not a demo.
         </p>
       </div>
 
@@ -48,8 +48,8 @@ export function Projects() {
               Featured — {hero.tags.slice(0, 2).join(" · ")}
             </div>
             <h3 style={{ fontSize: 26, fontWeight: 600, letterSpacing: "-0.02em", marginTop: 2 }}>{hero.name}</h3>
-            <p style={{ fontSize: 15, color: "rgba(10,10,10,0.6)", marginTop: 4 }}>{hero.tagline}</p>
-            <p style={{ fontSize: 14, lineHeight: 1.6, marginTop: 12, color: "rgba(10,10,10,0.72)" }}>{hero.description}</p>
+            <p style={{ fontSize: 15, color: "var(--color-ink-muted)", marginTop: 4 }}>{hero.tagline}</p>
+            <p style={{ fontSize: 14, lineHeight: 1.6, marginTop: 12, color: "var(--color-ink-soft)" }}>{hero.description}</p>
             <div className="feature-metrics" style={{ marginTop: 16 }}>
               {hero.tags.map((t) => (
                 <span key={t} className="metric-pill">

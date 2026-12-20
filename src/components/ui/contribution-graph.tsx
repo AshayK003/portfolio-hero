@@ -55,11 +55,11 @@ const DEFAULT_MONTH_LABELS = [
  * Colors map to your design system via inline styles.
  */
 const LEVEL_COLORS = [
-  "rgba(10,10,10,0.06)",  // 0 — empty
-  "rgba(177,18,38,0.35)",  // 1 — low (crimson 35%)
-  "rgba(177,18,38,0.60)",  // 2 — medium (crimson 60%)
-  "rgba(177,18,38,0.82)",  // 3 — high (crimson 82%)
-  "rgba(122,11,26,1.00)",  // 4 — max (crimson-dark solid)
+  "var(--graph-0)",  // 0 — empty
+  "var(--graph-1)",  // 1 — low (crimson 35%)
+  "var(--graph-2)",  // 2 — medium (crimson 60%)
+  "var(--graph-3)",  // 3 — high (crimson 82%)
+  "var(--graph-4)",  // 4 — max (crimson-dark solid)
 ]
 
 const DEFAULT_LABELS: Labels = {
@@ -421,7 +421,7 @@ export const ContributionGraphLegend = ({
           <svg height={blockSize} key={level} width={blockSize}>
             <title>{`${level} contributions`}</title>
             <rect
-              fill={LEVEL_COLORS[level]}
+              style={{ fill: LEVEL_COLORS[level] }}
               height={blockSize}
               rx={blockRadius}
               ry={blockRadius}

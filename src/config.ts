@@ -1,11 +1,11 @@
 export const site = {
   name: "Ashay Kushwaha",
   handle: "@sentinelcipher",
-  availability: "Open to collaborating — Q3 2026",
-  // NOTE: date-bound — update this for Q4 2026 and each quarter.
+  availability: "Open to collaborating — Q4 2026",
+  // NOTE: date-bound — update this for Q1 2027 and each quarter.
   headline: "I build systems that solve\nreal problems.",
   subheading:
-    "Open-source tools at the intersection of data, security, and social impact. Everything I ship is MIT-licensed and built to be reused.",
+    "Open-source tools at the intersection of data, security, and social impact. Everything I ship is open-source and built to be reused.",
   cta: { primary: "See My Work", secondary: "About Me" },
   nav: ["About", "Skills", "Projects", "Contact"],
 
@@ -32,13 +32,13 @@ export const site = {
       body2:
         "My work spans cybersecurity risk analysis, climate policy visualization, causal inference, and social impact platforms. The common thread: taking complex data and making it actionable for the people who need it most.",
     },
-    funFact: "Every project here is open-source, MIT-licensed, and built to be reused.",
+    funFact: "Every project here is open-source and built to be reused.",
   },
 
   stats: [
-      { value: "29", label: "Open Source Projects", short: "Projects" },
-      { value: "68", label: "PR Contributions", short: "Contributions" },
-      { value: "50", label: "PRs Merged", short: "Merged" },
+      { value: "40", label: "External PRs Merged", short: "Merged" },
+      { value: "115", label: "PRs Authored", short: "Authored" },
+      { value: "58", label: "Public Repositories", short: "Repos" },
     ],
 
   projects: [
@@ -230,6 +230,6 @@ export const site = {
       { label: "GitHub", url: "https://github.com/AshayK003", icon: "Github" },
       { label: "X", url: "https://x.com/sentinelcipher", icon: "Twitter" },
       { label: "LinkedIn", url: "https://linkedin.com/in/ashay-kushwaha-7a3101266", icon: "Linkedin" },
-      { label: "Medium", url: "https://medium.com/@sentinelcipher3301", icon: "Medium" },
+      { label: "Medium", url: "https://medium.com/@darkcharon3301_96987", icon: "Medium" },
     ],
 } as const
