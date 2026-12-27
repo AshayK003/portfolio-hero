@@ -36,9 +36,9 @@ export const site = {
   },
 
   stats: [
-      { value: "40", label: "External PRs Merged", short: "Merged" },
-      { value: "115", label: "PRs Authored", short: "Authored" },
-      { value: "58", label: "Public Repositories", short: "Repos" },
+      { value: "50", label: "External PRs Merged", short: "Merged" },
+      { value: "126", label: "PRs Authored", short: "Authored" },
+      { value: "68", label: "Public Repositories", short: "Repos" },
     ],
 
   projects: [
